@@ -1,0 +1,23 @@
+Executive Summary
+
+Project Title: Customer Churn Analysis and Retention Strategy
+
+This project analyzes customer churn behavior using data analytics techniques to identify patterns that lead to customer attrition. Customer churn is a critical business challenge because retaining existing customers is often more cost-effective than acquiring new ones.
+
+The dataset contains 500 customer records including information about customer tenure, monthly charges, total charges, and churn status. Exploratory data analysis and statistical techniques were applied to identify key patterns and relationships within the data.
+
+The analysis shows that customers with shorter tenure are more likely to churn compared to long-term customers. Additionally, customers with higher monthly charges show slightly higher churn probability.
+
+Several visualizations including churn distribution charts, box plots, and correlation heatmaps were used to better understand customer behavior patterns.
+
+Based on the analysis, several business strategies are recommended:
+
+Improve onboarding experience for new customers
+
+Provide loyalty rewards for long-term customers
+
+Monitor high-risk customers with higher monthly charges
+
+Implement proactive customer engagement strategies
+
+These insights can help businesses reduce churn rates and improve customer retention.

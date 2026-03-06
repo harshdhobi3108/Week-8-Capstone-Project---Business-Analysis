@@ -1,0 +1,100 @@
+Technical Report
+
+Customer Churn Analysis
+
+1. Introduction
+
+Customer churn refers to the loss of customers who stop using a company’s products or services. High churn rates negatively affect business revenue and growth. This project aims to analyze customer churn patterns and identify factors contributing to customer attrition.
+
+2. Dataset Description
+
+The dataset contains customer information with the following attributes:
+
+Column	Description
+CustomerID	Unique identifier for each customer
+Tenure	Number of months customer stayed with the company
+MonthlyCharges	Monthly service charges
+TotalCharges	Total amount paid by customer
+Churn	Indicates whether the customer left or stayed
+
+Dataset Size: 500 rows
+
+3. Tools and Technologies
+
+The following tools were used:
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+Jupyter Notebook
+
+4. Data Cleaning
+
+Data preparation included:
+
+Loading the dataset using Pandas
+
+Checking for missing values
+
+Ensuring correct data types
+
+Preparing the dataset for analysis
+
+5. Exploratory Data Analysis (EDA)
+
+Several visualization techniques were used to understand the data:
+
+Churn Distribution
+
+Shows the proportion of customers who churned vs those who stayed.
+
+Monthly Charges Distribution
+
+Analyzes the distribution of customer monthly payments.
+
+Tenure vs Churn
+
+Identifies the relationship between customer duration and churn behavior.
+
+Monthly Charges vs Churn
+
+Analyzes how pricing affects churn behavior.
+
+Correlation Heatmap
+
+Shows relationships between numerical variables.
+
+6. Key Insights
+
+The analysis revealed the following insights:
+
+Approximately 28% of customers churned
+
+Customers with shorter tenure are more likely to churn
+
+Customers with higher monthly charges show slightly higher churn
+
+Long-term customers tend to remain loyal
+
+7. Business Recommendations
+
+Based on the findings, the following recommendations are proposed:
+
+Improve onboarding for new customers
+
+Offer loyalty programs for long-term users
+
+Monitor customers with high monthly charges
+
+Enhance customer support services
+
+8. Conclusion
+
+This project demonstrates how data analysis can provide valuable insights into customer behavior and help businesses develop effective retention strategies. By implementing data-driven decisions, organizations can reduce churn and improve customer satisfaction.
